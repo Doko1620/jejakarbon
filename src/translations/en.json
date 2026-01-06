@@ -1,0 +1,155 @@
+{
+    "nav": {
+        "home": "Home",
+        "calculator": "Calculator",
+        "mspo": "MSPO",
+        "market": "Market",
+        "community": "Community",
+        "about": "About",
+        "getStarted": "Get Started"
+    },
+    "hero": {
+        "badge": "Sustainable Farming Platform",
+        "title": "Track Your Farm's",
+        "titleHighlight": "Carbon Footprint",
+        "subtitle": "Empowering Malaysian farmers to measure emissions, earn carbon credits, and build a sustainable future with AI-powered insights.",
+        "cta": "Calculate Your Emissions",
+        "ctaSecondary": "Learn More",
+        "stats": {
+            "farmers": "Farmers",
+            "reduced": "Tonnes Reduced",
+            "credits": "Credits Generated"
+        }
+    },
+    "calculator": {
+        "badge": "Carbon Calculator",
+        "title": "Calculate Your Farm's Carbon Footprint",
+        "subtitle": "Enter your farm details below to get an accurate assessment of your carbon emissions and discover opportunities for carbon credits.",
+        "trySample": "Try Sample Farmer",
+        "reset": "Reset",
+        "landSize": "Land Size (Hectares)",
+        "landSizeHint": "Total cultivated area",
+        "fertilizerType": "Fertilizer Type",
+        "fertilizerHint": "Primary fertilizer used",
+        "fuelUsage": "Fuel Usage (Liters/Month)",
+        "fuelHint": "Diesel for machinery & transport",
+        "energyUsage": "Energy Usage (kWh/Month)",
+        "energyHint": "Electricity consumption",
+        "waterUsage": "Water Usage (m³/Month)",
+        "waterHint": "Total irrigation water used",
+        "calculate": "Calculate My Carbon Footprint",
+        "calculating": "Calculating..."
+    },
+    "results": {
+        "badge": "Your Results",
+        "title": "Your Carbon Footprint Analysis",
+        "subtitle": "Based on your inputs, here's a comprehensive view of your farm's environmental impact.",
+        "totalEmissions": "Total Emissions",
+        "emissionsUnit": "tonnes CO₂e/year",
+        "industryAvg": "Industry average",
+        "breakdown": "Emissions Breakdown",
+        "creditPotential": "Carbon Credit Potential",
+        "creditBasis": "Based on your emissions vs industry average",
+        "creditsYear": "Credits/Year",
+        "potentialMYR": "Potential MYR/Year",
+        "aiRecommendations": "AI Recommendations",
+        "learnMore": "Learn more",
+        "downloadReport": "Download Report",
+        "belowAvg": "below average",
+        "aboveAvg": "above average"
+    },
+    "comparison": {
+        "badge": "Impact Comparison",
+        "title": "See Your Transformation",
+        "subtitle": "Compare your current practices with the potential impact of implementing our recommendations.",
+        "current": "Current Practices",
+        "withJejakarbon": "With Jejakarbon",
+        "timeframes": {
+            "6months": "6 Months",
+            "1year": "1 Year",
+            "2years": "2 Years",
+            "5years": "5 Years"
+        },
+        "metrics": {
+            "emissions": "Annual Emissions",
+            "costs": "Operating Costs",
+            "credits": "Carbon Credits",
+            "netBenefit": "Net Annual Benefit"
+        },
+        "reduction": "reduction",
+        "savings": "savings",
+        "earned": "earned",
+        "total": "total benefit"
+    },
+    "stories": {
+        "badge": "Success Stories",
+        "title": "Farmers Like You Are Succeeding",
+        "subtitle": "Real Malaysian farmers share their journey with Jejakarbon and the impact on their farms.",
+        "using": "Using Jejakarbon for",
+        "costReduction": "Cost Reduction",
+        "emissionsReduced": "Emissions Reduced",
+        "creditsEarned": "Credits Earned",
+        "readMore": "Read Full Story",
+        "close": "Close"
+    },
+    "mspo": {
+        "badge": "MSPO Compliance",
+        "title": "MSPO Certification Tracker",
+        "subtitle": "Track your progress towards Malaysian Sustainable Palm Oil certification across all 7 principles.",
+        "complianceScore": "Compliance Score",
+        "principles": "7 MSPO Principles",
+        "documents": "Documents",
+        "uploaded": "Uploaded",
+        "pending": "Pending",
+        "gapAnalysis": "Gap Analysis",
+        "viewDetails": "View Details"
+    },
+    "market": {
+        "badge": "BCX Carbon Market",
+        "title": "Carbon Credit Trading",
+        "subtitle": "Track real-time carbon credit prices on the Bursa Carbon Exchange and manage your credit portfolio.",
+        "currentPrice": "Current Price",
+        "change24h": "24h Change",
+        "high24h": "24h High",
+        "low24h": "24h Low",
+        "volume": "Volume",
+        "yourPortfolio": "Your Portfolio",
+        "available": "Available",
+        "pending": "Pending",
+        "sold": "Sold",
+        "totalEarnings": "Total Earnings",
+        "sellCredits": "Sell Credits",
+        "buyCredits": "Buy Credits"
+    },
+    "community": {
+        "badge": "Community Impact",
+        "title": "Together We're Making a Difference",
+        "subtitle": "See the collective impact of Malaysian farmers working towards sustainability.",
+        "totalFarmers": "Total Farmers",
+        "totalReduced": "Total CO₂ Reduced",
+        "totalCredits": "Credits Generated",
+        "totalEarnings": "Total Earnings",
+        "equivalent": "Environmental Equivalent",
+        "trees": "Trees Planted",
+        "cars": "Cars Off Road",
+        "regionalLeaderboard": "Regional Leaderboard"
+    },
+    "footer": {
+        "tagline": "Empowering Malaysian farmers for a sustainable future.",
+        "product": "Product",
+        "resources": "Resources",
+        "company": "Company",
+        "legal": "Legal",
+        "copyright": "© 2026 Jejakarbon. All rights reserved."
+    },
+    "common": {
+        "tonnes": "tonnes",
+        "hectares": "hectares",
+        "year": "year",
+        "month": "month",
+        "days": "days",
+        "easy": "Easy",
+        "medium": "Medium",
+        "hard": "Hard"
+    }
+}

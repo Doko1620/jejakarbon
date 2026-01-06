@@ -1,0 +1,155 @@
+{
+    "nav": {
+        "home": "Laman Utama",
+        "calculator": "Kalkulator",
+        "mspo": "MSPO",
+        "market": "Pasaran",
+        "community": "Komuniti",
+        "about": "Tentang",
+        "getStarted": "Mulakan"
+    },
+    "hero": {
+        "badge": "Platform Pertanian Mampan",
+        "title": "Jejaki Jejak Karbon",
+        "titleHighlight": "Ladang Anda",
+        "subtitle": "Memperkasakan petani Malaysia untuk mengukur pelepasan, memperoleh kredit karbon, dan membina masa depan yang mampan dengan pandangan AI.",
+        "cta": "Kira Pelepasan Anda",
+        "ctaSecondary": "Ketahui Lebih Lanjut",
+        "stats": {
+            "farmers": "Petani",
+            "reduced": "Tan Dikurangkan",
+            "credits": "Kredit Dijana"
+        }
+    },
+    "calculator": {
+        "badge": "Kalkulator Karbon",
+        "title": "Kira Jejak Karbon Ladang Anda",
+        "subtitle": "Masukkan butiran ladang anda untuk mendapatkan penilaian tepat pelepasan karbon dan temui peluang kredit karbon.",
+        "trySample": "Cuba Contoh Petani",
+        "reset": "Set Semula",
+        "landSize": "Saiz Tanah (Hektar)",
+        "landSizeHint": "Jumlah kawasan tanaman",
+        "fertilizerType": "Jenis Baja",
+        "fertilizerHint": "Baja utama digunakan",
+        "fuelUsage": "Penggunaan Bahan Api (Liter/Bulan)",
+        "fuelHint": "Diesel untuk jentera & pengangkutan",
+        "energyUsage": "Penggunaan Tenaga (kWh/Bulan)",
+        "energyHint": "Penggunaan elektrik",
+        "waterUsage": "Penggunaan Air (m³/Bulan)",
+        "waterHint": "Jumlah air pengairan",
+        "calculate": "Kira Jejak Karbon Saya",
+        "calculating": "Mengira..."
+    },
+    "results": {
+        "badge": "Keputusan Anda",
+        "title": "Analisis Jejak Karbon Anda",
+        "subtitle": "Berdasarkan input anda, berikut ialah gambaran menyeluruh impak alam sekitar ladang anda.",
+        "totalEmissions": "Jumlah Pelepasan",
+        "emissionsUnit": "tan CO₂e/tahun",
+        "industryAvg": "Purata industri",
+        "breakdown": "Pecahan Pelepasan",
+        "creditPotential": "Potensi Kredit Karbon",
+        "creditBasis": "Berdasarkan pelepasan anda vs purata industri",
+        "creditsYear": "Kredit/Tahun",
+        "potentialMYR": "Potensi RM/Tahun",
+        "aiRecommendations": "Cadangan AI",
+        "learnMore": "Ketahui lebih lanjut",
+        "downloadReport": "Muat Turun Laporan",
+        "belowAvg": "bawah purata",
+        "aboveAvg": "atas purata"
+    },
+    "comparison": {
+        "badge": "Perbandingan Impak",
+        "title": "Lihat Transformasi Anda",
+        "subtitle": "Bandingkan amalan semasa anda dengan potensi impak melaksanakan cadangan kami.",
+        "current": "Amalan Semasa",
+        "withJejakarbon": "Dengan Jejakarbon",
+        "timeframes": {
+            "6months": "6 Bulan",
+            "1year": "1 Tahun",
+            "2years": "2 Tahun",
+            "5years": "5 Tahun"
+        },
+        "metrics": {
+            "emissions": "Pelepasan Tahunan",
+            "costs": "Kos Operasi",
+            "credits": "Kredit Karbon",
+            "netBenefit": "Manfaat Bersih Tahunan"
+        },
+        "reduction": "pengurangan",
+        "savings": "penjimatan",
+        "earned": "diperoleh",
+        "total": "jumlah manfaat"
+    },
+    "stories": {
+        "badge": "Kisah Kejayaan",
+        "title": "Petani Seperti Anda Berjaya",
+        "subtitle": "Petani Malaysia sebenar berkongsi pengalaman mereka dengan Jejakarbon dan impaknya pada ladang mereka.",
+        "using": "Menggunakan Jejakarbon selama",
+        "costReduction": "Pengurangan Kos",
+        "emissionsReduced": "Pelepasan Dikurangkan",
+        "creditsEarned": "Kredit Diperoleh",
+        "readMore": "Baca Kisah Penuh",
+        "close": "Tutup"
+    },
+    "mspo": {
+        "badge": "Pematuhan MSPO",
+        "title": "Penjejak Pensijilan MSPO",
+        "subtitle": "Jejaki kemajuan anda ke arah pensijilan Minyak Sawit Mampan Malaysia merentasi semua 7 prinsip.",
+        "complianceScore": "Skor Pematuhan",
+        "principles": "7 Prinsip MSPO",
+        "documents": "Dokumen",
+        "uploaded": "Dimuat Naik",
+        "pending": "Tertangguh",
+        "gapAnalysis": "Analisis Jurang",
+        "viewDetails": "Lihat Butiran"
+    },
+    "market": {
+        "badge": "Pasaran Karbon BCX",
+        "title": "Dagangan Kredit Karbon",
+        "subtitle": "Jejaki harga kredit karbon masa nyata di Bursa Carbon Exchange dan uruskan portfolio kredit anda.",
+        "currentPrice": "Harga Semasa",
+        "change24h": "Perubahan 24j",
+        "high24h": "Tertinggi 24j",
+        "low24h": "Terendah 24j",
+        "volume": "Volum",
+        "yourPortfolio": "Portfolio Anda",
+        "available": "Tersedia",
+        "pending": "Tertangguh",
+        "sold": "Dijual",
+        "totalEarnings": "Jumlah Pendapatan",
+        "sellCredits": "Jual Kredit",
+        "buyCredits": "Beli Kredit"
+    },
+    "community": {
+        "badge": "Impak Komuniti",
+        "title": "Bersama Kita Membuat Perubahan",
+        "subtitle": "Lihat impak kolektif petani Malaysia yang berusaha ke arah kemampanan.",
+        "totalFarmers": "Jumlah Petani",
+        "totalReduced": "Jumlah CO₂ Dikurangkan",
+        "totalCredits": "Kredit Dijana",
+        "totalEarnings": "Jumlah Pendapatan",
+        "equivalent": "Setara Alam Sekitar",
+        "trees": "Pokok Ditanam",
+        "cars": "Kereta Dikeluarkan",
+        "regionalLeaderboard": "Papan Pendahulu Serantau"
+    },
+    "footer": {
+        "tagline": "Memperkasakan petani Malaysia untuk masa depan yang mampan.",
+        "product": "Produk",
+        "resources": "Sumber",
+        "company": "Syarikat",
+        "legal": "Perundangan",
+        "copyright": "© 2026 Jejakarbon. Hak cipta terpelihara."
+    },
+    "common": {
+        "tonnes": "tan",
+        "hectares": "hektar",
+        "year": "tahun",
+        "month": "bulan",
+        "days": "hari",
+        "easy": "Mudah",
+        "medium": "Sederhana",
+        "hard": "Sukar"
+    }
+}
